@@ -3,6 +3,16 @@
   "hasPartisanRegistration": true,
   "registrationHistory": [
     {
+      "date": "2026-11-01",
+      "total": 3292513,
+      "source": "California Secretary of State",
+      "sourceUrl": "https://www.sos.ca.gov/elections/voter-registration",
+      "democratic": 1118715,
+      "republican": 1065763,
+      "independent": 886427,
+      "other": 221608
+    },
+    {
       "date": "2026-10-01",
       "total": 5489447,
       "source": "California Secretary of State",
@@ -93,6 +103,6 @@
       "other": 292146
     }
   ],
-  "lastUpdated": "2026-10-01T12:43:33.510Z",
+  "lastUpdated": "2026-11-01T12:53:13.646Z",
   "updateFrequency": "monthly"
 }

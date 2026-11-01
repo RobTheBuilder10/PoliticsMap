@@ -3,6 +3,12 @@
   "hasPartisanRegistration": false,
   "registrationHistory": [
     {
+      "date": "2026-11-01",
+      "total": 3139613,
+      "source": "Michigan Secretary of State",
+      "sourceUrl": "https://mvic.sos.state.mi.us/"
+    },
+    {
       "date": "2026-10-01",
       "total": 3493698,
       "source": "Michigan Secretary of State",
@@ -57,6 +63,6 @@
       "sourceUrl": "https://mvic.sos.state.mi.us/"
     }
   ],
-  "lastUpdated": "2026-10-01T12:43:35.515Z",
+  "lastUpdated": "2026-11-01T12:53:15.691Z",
   "updateFrequency": "monthly"
 }

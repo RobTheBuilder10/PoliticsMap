@@ -3,6 +3,16 @@
   "hasPartisanRegistration": true,
   "registrationHistory": [
     {
+      "date": "2026-11-01",
+      "total": 2479445,
+      "source": "Colorado Secretary of State",
+      "sourceUrl": "https://www.sos.state.co.us/pubs/elections/VoterRegNumbers/VoterRegNumbers.html",
+      "democratic": 764656,
+      "republican": 952360,
+      "independent": 609942,
+      "other": 152487
+    },
+    {
       "date": "2026-10-01",
       "total": 3485741,
       "source": "Colorado Secretary of State",
@@ -93,6 +103,6 @@
       "other": 274568
     }
   ],
-  "lastUpdated": "2026-10-01T12:43:34.011Z",
+  "lastUpdated": "2026-11-01T12:53:14.153Z",
   "updateFrequency": "monthly"
 }

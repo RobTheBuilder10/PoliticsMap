@@ -3,6 +3,16 @@
   "hasPartisanRegistration": true,
   "registrationHistory": [
     {
+      "date": "2026-11-01",
+      "total": 4613058,
+      "source": "North Carolina Secretary of State",
+      "sourceUrl": "https://www.ncsbe.gov/results-data/voter-registration-data",
+      "democratic": 1840987,
+      "republican": 1440976,
+      "independent": 1064875,
+      "other": 266220
+    },
+    {
       "date": "2026-10-01",
       "total": 4476626,
       "source": "North Carolina Secretary of State",
@@ -93,6 +103,6 @@
       "other": 163719
     }
   ],
-  "lastUpdated": "2026-10-01T12:43:36.016Z",
+  "lastUpdated": "2026-11-01T12:53:16.191Z",
   "updateFrequency": "monthly"
 }

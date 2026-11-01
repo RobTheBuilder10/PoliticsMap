@@ -3,6 +3,12 @@
   "hasPartisanRegistration": false,
   "registrationHistory": [
     {
+      "date": "2026-11-01",
+      "total": 4830910,
+      "source": "Georgia Secretary of State",
+      "sourceUrl": "https://sos.ga.gov/page/voter-registration-statistics"
+    },
+    {
       "date": "2026-10-01",
       "total": 1155041,
       "source": "Georgia Secretary of State",
@@ -57,6 +63,6 @@
       "sourceUrl": "https://sos.ga.gov/page/voter-registration-statistics"
     }
   ],
-  "lastUpdated": "2026-10-01T12:43:35.013Z",
+  "lastUpdated": "2026-11-01T12:53:15.190Z",
   "updateFrequency": "monthly"
 }

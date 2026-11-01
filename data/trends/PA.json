@@ -3,6 +3,16 @@
   "hasPartisanRegistration": true,
   "registrationHistory": [
     {
+      "date": "2026-11-01",
+      "total": 3618566,
+      "source": "Pennsylvania Secretary of State",
+      "sourceUrl": "https://www.dos.pa.gov/VotingElections/OtherServicesEvents/VotingElectionStatistics/Pages/default.aspx",
+      "democratic": 1371399,
+      "republican": 1342281,
+      "independent": 723907,
+      "other": 180979
+    },
+    {
       "date": "2026-10-01",
       "total": 2322190,
       "source": "Pennsylvania Secretary of State",
@@ -93,6 +103,6 @@
       "other": 361805
     }
   ],
-  "lastUpdated": "2026-10-01T12:43:37.019Z",
+  "lastUpdated": "2026-11-01T12:53:17.195Z",
   "updateFrequency": "monthly"
 }
