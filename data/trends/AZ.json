@@ -3,6 +3,16 @@
   "hasPartisanRegistration": true,
   "registrationHistory": [
     {
+      "date": "2026-12-02",
+      "total": 3235152,
+      "source": "Arizona Secretary of State",
+      "sourceUrl": "https://azsos.gov/elections/voter-registration-historical-election-data",
+      "democratic": 1030417,
+      "republican": 1259506,
+      "independent": 756182,
+      "other": 189047
+    },
+    {
       "date": "2026-11-01",
       "total": 1268678,
       "source": "Arizona Secretary of State",
@@ -223,7 +233,7 @@
       "sourceUrl": "https://azsos.gov/elections/voter-registration-historical-election-data"
     }
   ],
-  "lastUpdated": "2026-11-01T12:53:13.145Z",
+  "lastUpdated": "2026-12-02T01:39:16.338Z",
   "updateFrequency": "monthly",
   "coverageNotes": "Arizona publishes monthly voter registration statistics by party"
 }

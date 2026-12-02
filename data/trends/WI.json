@@ -3,6 +3,12 @@
   "hasPartisanRegistration": false,
   "registrationHistory": [
     {
+      "date": "2026-12-02",
+      "total": 3995887,
+      "source": "Wisconsin Secretary of State",
+      "sourceUrl": "https://elections.wi.gov/statistics-data"
+    },
+    {
       "date": "2026-11-01",
       "total": 4407377,
       "source": "Wisconsin Secretary of State",
@@ -63,6 +69,6 @@
       "sourceUrl": "https://elections.wi.gov/statistics-data"
     }
   ],
-  "lastUpdated": "2026-11-01T12:53:18.197Z",
+  "lastUpdated": "2026-12-02T01:39:21.479Z",
   "updateFrequency": "quarterly"
 }

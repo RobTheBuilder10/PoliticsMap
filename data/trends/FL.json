@@ -3,6 +3,16 @@
   "hasPartisanRegistration": true,
   "registrationHistory": [
     {
+      "date": "2026-12-02",
+      "total": 2224663,
+      "source": "Florida Secretary of State",
+      "sourceUrl": "https://dos.myflorida.com/elections/data-statistics/voter-registration-statistics/",
+      "democratic": 819923,
+      "republican": 815124,
+      "independent": 471691,
+      "other": 117925
+    },
+    {
       "date": "2026-11-01",
       "total": 5374945,
       "source": "Florida Secretary of State",
@@ -103,6 +113,6 @@
       "other": 75044
     }
   ],
-  "lastUpdated": "2026-11-01T12:53:14.687Z",
+  "lastUpdated": "2026-12-02T01:39:17.920Z",
   "updateFrequency": "monthly"
 }

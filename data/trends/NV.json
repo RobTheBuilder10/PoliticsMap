@@ -3,6 +3,16 @@
   "hasPartisanRegistration": true,
   "registrationHistory": [
     {
+      "date": "2026-12-02",
+      "total": 4715903,
+      "source": "Nevada Secretary of State",
+      "sourceUrl": "https://www.nvsos.gov/sos/elections/voters/voter-registration-statistics",
+      "democratic": 1828817,
+      "republican": 1721684,
+      "independent": 932320,
+      "other": 233082
+    },
+    {
       "date": "2026-11-01",
       "total": 3510730,
       "source": "Nevada Secretary of State",
@@ -103,6 +113,6 @@
       "other": 207507
     }
   ],
-  "lastUpdated": "2026-11-01T12:53:16.693Z",
+  "lastUpdated": "2026-12-02T01:39:19.975Z",
   "updateFrequency": "monthly"
 }

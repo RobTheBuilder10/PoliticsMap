@@ -3,6 +3,12 @@
   "hasPartisanRegistration": false,
   "registrationHistory": [
     {
+      "date": "2026-12-02",
+      "total": 1775064,
+      "source": "Texas Secretary of State",
+      "sourceUrl": "https://www.sos.texas.gov/elections/historical/index.shtml"
+    },
+    {
       "date": "2026-11-01",
       "total": 5304401,
       "source": "Texas Secretary of State",
@@ -63,6 +69,6 @@
       "sourceUrl": "https://www.sos.texas.gov/elections/historical/index.shtml"
     }
   ],
-  "lastUpdated": "2026-11-01T12:53:17.696Z",
+  "lastUpdated": "2026-12-02T01:39:20.978Z",
   "updateFrequency": "monthly"
 }
